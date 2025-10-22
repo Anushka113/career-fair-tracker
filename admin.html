@@ -1,0 +1,99 @@
+<button class="back-btn" onclick="window.location.href='index.html'">⬅ Back to Home</button>
+
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/script.js" defer></script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Fair Tracker – Admin Dashboard</title>
+
+
+</head>
+<body>
+
+<header>
+  <div class="topnav">
+    <span>📊 Admin Dashboard – Career Fair Tracker</span>
+    <button class="back-btn" onclick="window.location.href='index.html'">🏠 Home</button>
+  </div>
+</header>
+
+<div class="container">
+  <h2>Welcome, Admin!</h2>
+  <p style="text-align:center; color:#555;">Manage student participation, fairs, and internship outcomes.</p>
+
+  <!-- Section 1: Fair Management -->
+  <div class="section">
+    <div class="section-title">🗓️ Manage Career Fairs</div>
+    <table>
+      <tr>
+        <th>Fair Name</th>
+        <th>Semester</th>
+        <th>Date</th>
+        <th>Location</th>
+        <th>Actions</th>
+      </tr>
+      <tr>
+        <td>Fall Career Expo</td>
+        <td>Fall 2025</td>
+        <td>Oct 28</td>
+        <td>Student Center</td>
+        <td><button>Edit</button> <button>Delete</button></td>
+      </tr>
+      <tr>
+        <td>Winter Internship Fair</td>
+        <td>Winter 2026</td>
+        <td>Feb 15</td>
+        <td>Engineering Hall</td>
+        <td><button>Edit</button> <button>Delete</button></td>
+      </tr>
+    </table>
+    <button style="margin-top:10px;" onclick="addFair()">+ Add New Fair</button>
+  </div>
+
+  <!-- Section 2: Analytics -->
+  <div class="section">
+    <div class="section-title">📈 Analytics Overview</div>
+    <div class="chart-box">Attendance by Major (Chart Placeholder)</div>
+    <div class="chart-box">Internship Outcomes (Chart Placeholder)</div>
+    <div class="chart-box">Certificate Levels (Chart Placeholder)</div>
+  </div>
+
+  <!-- Section 3: Outcome Validation -->
+  <div class="section">
+    <div class="section-title">✅ Verify Internship Outcomes</div>
+    <table>
+      <tr>
+        <th>Student Name</th>
+        <th>Major</th>
+        <th>Outcome</th>
+        <th>Verified</th>
+        <th>Action</th>
+      </tr>
+      <tr>
+        <td>Anushka Eggadi</td>
+        <td>Computer Science</td>
+        <td>Internship</td>
+        <td>❌</td>
+        <td><button onclick="verifyOutcome(this)">Mark Verified</button></td>
+      </tr>
+      <tr>
+        <td>Barath Mahendran</td>
+        <td>Information Tech</td>
+        <td>Full-Time</td>
+        <td>✅</td>
+        <td><button disabled>Verified</button></td>
+      </tr>
+    </table>
+  </div>
+
+</div>
+
+<footer>© 2025 Wayne State Career Services | Admin Portal</footer>
+
+
+</body>
+</html>

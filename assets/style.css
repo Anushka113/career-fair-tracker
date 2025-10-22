@@ -1,0 +1,180 @@
+/* === Global Styles === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #00563f;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+h1, h2 {
+  color: #00563f;
+  text-align: center;
+}
+
+button {
+  background: #ffb81c;
+  color: #003300;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #ffcd4b;
+}
+
+footer {
+  background: #003822;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+/* === Shared Layout === */
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* === Input & Form Elements === */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* === Certificates & Results === */
+.result {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #eaf8f0;
+  font-weight: 500;
+  display: none;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-weight: 600;
+  color: white;
+}
+
+.explorer { background: #4caf50; }
+.engaged  { background: #2196f3; }
+.ready    { background: #ff9800; }
+.pro      { background: #9c27b0; }
+
+/* === Admin Tables === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background: #00563f;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.chart-box {
+  background: #eaf8f0;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 500;
+  color: #00563f;
+}
+
+/* === Back Button === */
+.back-btn {
+  background: #ffffff;
+  color: #00563f;
+  border: 2px solid #00563f;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.back-btn:hover {
+  background: #00563f;
+  color: white;
+}
+
+/* === Homepage Cards === */
+.login-options {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 14px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  color: #00563f;
+  font-size: 1.3rem;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.9rem;
+}
